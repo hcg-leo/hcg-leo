@@ -19,7 +19,7 @@ machines = {
         "sync": "webdav",
     },
 }
-quote = '"abandon your fear. look forward. move forward and never stop."'
+quote = '"abandon your fear. dont hesitate, move now"'
 
 bg, fg = "#2E3440", "#D8DEE9"
 nord = ["#8FBCBB", "#88C0D0", "#81A1C1", "#5E81AC", "#BF616A", "#D08770", "#EBCB8B", "#A3BE8C", "#B48EAD"]
