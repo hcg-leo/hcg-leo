@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1182" height="270" viewBox="0 0 1182 270">
+<svg xmlns="http://www.w3.org/2000/svg" width="586" height="270" viewBox="0 0 586 270">
 <style>
 text{font:14px monospace;fill:#D8DEE9}
 .b{font-weight:bold}
 </style>
-<rect width="1182" height="270" fill="#2E3440"/>
+<rect width="586" height="270" fill="#2E3440"/>
 <text class="b" x="24" y="36">main</text>
 <rect x="24" y="44" width="252" height="2" fill="#D8DEE9"/>
 <text x="24" y="68">os</text>
@@ -32,14 +32,14 @@ text{font:14px monospace;fill:#D8DEE9}
 <text x="386" y="156">jellyfin</text>
 <text x="310" y="178">sync</text>
 <text x="386" y="178">webdav</text>
-<text x="24" y="222">&quot;abandon your fear. look forward. move forward and never stop. you will age if you pull back. you will die if you hesitate.&quot; - zangetsu</text>
-<rect x="24" y="240" width="126" height="6" fill="#8FBCBB"/>
-<rect x="150" y="240" width="126" height="6" fill="#88C0D0"/>
-<rect x="276" y="240" width="126" height="6" fill="#81A1C1"/>
-<rect x="402" y="240" width="126" height="6" fill="#5E81AC"/>
-<rect x="528" y="240" width="126" height="6" fill="#BF616A"/>
-<rect x="654" y="240" width="126" height="6" fill="#D08770"/>
-<rect x="780" y="240" width="126" height="6" fill="#EBCB8B"/>
-<rect x="906" y="240" width="126" height="6" fill="#A3BE8C"/>
-<rect x="1032" y="240" width="126" height="6" fill="#B48EAD"/>
+<text x="24" y="222">&quot;the cold water doesnt get warmer if you jump late&quot;</text>
+<rect x="24" y="240" width="60" height="6" fill="#8FBCBB"/>
+<rect x="84" y="240" width="60" height="6" fill="#88C0D0"/>
+<rect x="144" y="240" width="59" height="6" fill="#81A1C1"/>
+<rect x="203" y="240" width="60" height="6" fill="#5E81AC"/>
+<rect x="263" y="240" width="60" height="6" fill="#BF616A"/>
+<rect x="323" y="240" width="60" height="6" fill="#D08770"/>
+<rect x="383" y="240" width="59" height="6" fill="#EBCB8B"/>
+<rect x="442" y="240" width="60" height="6" fill="#A3BE8C"/>
+<rect x="502" y="240" width="60" height="6" fill="#B48EAD"/>
 </svg>

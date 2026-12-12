@@ -19,7 +19,7 @@ machines = {
         "sync": "webdav",
     },
 }
-quote = '"abandon your fear. look forward. move forward and never stop. you will age if you pull back. you will die if you hesitate." - zangetsu'
+quote = '"the cold water doesnt get warmer if you jump late"'
 
 bg, fg = "#2E3440", "#D8DEE9"
 nord = ["#8FBCBB", "#88C0D0", "#81A1C1", "#5E81AC", "#BF616A", "#D08770", "#EBCB8B", "#A3BE8C", "#B48EAD"]
